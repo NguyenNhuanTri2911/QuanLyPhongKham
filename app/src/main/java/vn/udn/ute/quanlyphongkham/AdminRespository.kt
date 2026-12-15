@@ -1,4 +1,4 @@
-package vn.udn.ute.quanlyphongkham
+package vn.udn.ute.quanlyphongkham.repository
 
 import vn.udn.ute.appck.apphealthmate.database.SqlServerManager
 import vn.udn.ute.appck.apphealthmate.model.*

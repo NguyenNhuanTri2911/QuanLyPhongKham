@@ -1,4 +1,4 @@
-package vn.udn.ute.quanlyphongkham
+package vn.udn.ute.quanlyphongkham.ui.admin
 
 
 import android.content.Intent
