@@ -52,19 +52,6 @@
                 android:text="@string/app_slogan"
                 android:textColor="#E0F2FE"
                 android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/tvDbStatus"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_badge_glass"
-                android:paddingHorizontal="14dp"
-                android:paddingVertical="5dp"
-                android:text="SQL Server: 10.0.2.2:1433 (HealthMateDB)"
-                android:textColor="@color/white"
-                android:textSize="11sp"
-                android:textStyle="bold" />
         </LinearLayout>
 
         <!-- Floating Login Form Card (Overlapping Header) -->
@@ -151,111 +138,40 @@
                     android:layout_marginTop="10dp"
                     android:text="@string/btn_login" />
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnGoRegister"
-                    style="@style/Widget.Material3.Button.TextButton"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:text="@string/btn_register_now"
-                    android:textAllCaps="false"
-                    android:textColor="@color/medical_blue"
-                    android:textStyle="bold" />
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Quick Role Switcher Card -->
-        <com.google.android.material.card.MaterialCardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginHorizontal="20dp"
-            android:layout_marginTop="16dp"
-            app:cardBackgroundColor="@color/bg_card"
-            app:cardCornerRadius="20dp"
-            app:cardElevation="1dp"
-            app:strokeColor="@color/border_gray"
-            app:strokeWidth="1dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Đăng nhập nhanh theo phân hệ (Demo SQL Server)"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
                     android:orientation="horizontal">
 
                     <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btnQuickPatient"
-                        style="@style/HealthMate.Button.Tonal"
-                        android:layout_width="0dp"
+                        android:id="@+id/btnForgotPassword"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginEnd="4dp"
-                        android:layout_weight="1"
-                        android:insetTop="0dp"
-                        android:insetBottom="0dp"
-                        android:minHeight="42dp"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="9dp"
-                        android:text="Bệnh nhân"
-                        android:textSize="12sp" />
+                        android:text="Quên mật khẩu?"
+                        android:textAllCaps="false"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
 
                     <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btnQuickDoctor"
-                        style="@style/HealthMate.Button.Tonal"
-                        android:layout_width="0dp"
+                        android:id="@+id/btnGoRegister"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_marginHorizontal="4dp"
-                        android:layout_weight="1"
-                        android:insetTop="0dp"
-                        android:insetBottom="0dp"
-                        android:minHeight="42dp"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="9dp"
-                        android:text="Bác sĩ"
-                        android:textSize="12sp" />
-
-                    <com.google.android.material.button.MaterialButton
-                        android:id="@+id/btnQuickAdmin"
-                        style="@style/HealthMate.Button.Tonal"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="4dp"
-                        android:layout_weight="1"
-                        android:insetTop="0dp"
-                        android:insetBottom="0dp"
-                        android:minHeight="42dp"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="9dp"
-                        android:text="Admin"
-                        android:textSize="12sp" />
+                        android:text="Đăng ký tài khoản mới →"
+                        android:textAllCaps="false"
+                        android:textColor="@color/medical_blue"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
                 </LinearLayout>
-
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnConfigSql"
-                    style="@style/Widget.Material3.Button.TextButton"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:insetTop="0dp"
-                    android:insetBottom="0dp"
-                    android:minHeight="40dp"
-                    android:paddingVertical="8dp"
-                    android:text="Cấu hình địa chỉ IP / Tài khoản SQL Server"
-                    android:textAllCaps="false"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="12sp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
