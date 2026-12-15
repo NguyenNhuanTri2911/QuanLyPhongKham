@@ -1,7 +1,7 @@
 package vn.udn.ute.quanlyphongkham.repository
 
-import vn.udn.ute.appck.apphealthmate.database.SqlServerManager
-import vn.udn.ute.appck.apphealthmate.model.*
+import vn.udn.ute.quanlyphongkham.database.SqlServerManager
+import vn.udn.ute.quanlyphongkham.model.*
 
 /**
  * Data class chứa 6 chỉ số KPI tổng quan trên màn hình AdminDashboardActivity.
@@ -359,3 +359,4 @@ object AdminRepository {
         return list.ifEmpty { PatientRepository.fallbackAppointments }
     }
 }
+

@@ -1,6 +1,5 @@
 package vn.udn.ute.quanlyphongkham.ui.admin
 
-
 import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
@@ -15,18 +14,18 @@ import androidx.core.widget.doAfterTextChanged
 import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import vn.udn.ute.appck.apphealthmate.R
-import vn.udn.ute.appck.apphealthmate.databinding.ActivityAdminDashboardBinding
-import vn.udn.ute.appck.apphealthmate.databinding.BottomSheetAdminAiRulesBinding
-import vn.udn.ute.appck.apphealthmate.databinding.BottomSheetAdminAnalyticsBinding
-import vn.udn.ute.appck.apphealthmate.databinding.BottomSheetAdminBroadcastBinding
-import vn.udn.ute.appck.apphealthmate.databinding.ItemAdminCardBinding
-import vn.udn.ute.appck.apphealthmate.repository.AdminRepository
-import vn.udn.ute.appck.apphealthmate.repository.AiRepository
-import vn.udn.ute.appck.apphealthmate.repository.PatientRepository
-import vn.udn.ute.appck.apphealthmate.ui.auth.LoginActivity
-import vn.udn.ute.appck.apphealthmate.util.SessionManager
-import vn.udn.ute.appck.apphealthmate.util.VietnameseTelex
+import vn.udn.ute.quanlyphongkham.R
+import vn.udn.ute.quanlyphongkham.databinding.ActivityAdminDashboardBinding
+import vn.udn.ute.quanlyphongkham.databinding.BottomSheetAdminAiRulesBinding
+import vn.udn.ute.quanlyphongkham.databinding.BottomSheetAdminAnalyticsBinding
+import vn.udn.ute.quanlyphongkham.databinding.BottomSheetAdminBroadcastBinding
+import vn.udn.ute.quanlyphongkham.databinding.ItemAdminCardBinding
+import vn.udn.ute.quanlyphongkham.repository.AdminRepository
+import vn.udn.ute.quanlyphongkham.repository.AiRepository
+import vn.udn.ute.quanlyphongkham.repository.PatientRepository
+import vn.udn.ute.quanlyphongkham.ui.auth.LoginActivity
+import vn.udn.ute.quanlyphongkham.util.SessionManager
+import vn.udn.ute.quanlyphongkham.util.VietnameseTelex
 
 /**
  * Màn hình Điều hành Bệnh viện Admin Control Center:

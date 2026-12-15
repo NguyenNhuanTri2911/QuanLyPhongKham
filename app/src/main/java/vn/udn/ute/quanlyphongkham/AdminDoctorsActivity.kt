@@ -1,6 +1,5 @@
 package vn.udn.ute.quanlyphongkham.ui.admin
 
-
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.os.Bundle
@@ -17,15 +16,15 @@ import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import vn.udn.ute.appck.apphealthmate.R
-import vn.udn.ute.appck.apphealthmate.databinding.ActivityAdminDoctorsBinding
-import vn.udn.ute.appck.apphealthmate.databinding.BottomSheetDoctorFormBinding
-import vn.udn.ute.appck.apphealthmate.databinding.ItemAdminCardBinding
-import vn.udn.ute.appck.apphealthmate.model.BacSi
-import vn.udn.ute.appck.apphealthmate.repository.AdminRepository
-import vn.udn.ute.appck.apphealthmate.repository.PatientRepository
-import vn.udn.ute.appck.apphealthmate.util.DoctorFormatter
-import vn.udn.ute.appck.apphealthmate.util.VietnameseTelex
+import vn.udn.ute.quanlyphongkham.R
+import vn.udn.ute.quanlyphongkham.databinding.ActivityAdminDoctorsBinding
+import vn.udn.ute.quanlyphongkham.databinding.BottomSheetDoctorFormBinding
+import vn.udn.ute.quanlyphongkham.databinding.ItemAdminCardBinding
+import vn.udn.ute.quanlyphongkham.model.BacSi
+import vn.udn.ute.quanlyphongkham.repository.AdminRepository
+import vn.udn.ute.quanlyphongkham.repository.PatientRepository
+import vn.udn.ute.quanlyphongkham.util.DoctorFormatter
+import vn.udn.ute.quanlyphongkham.util.VietnameseTelex
 
 /**
  * Màn hình Quản lý Bác sĩ:

@@ -1,6 +1,5 @@
 package vn.udn.ute.quanlyphongkham.ui.admin
 
-
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.os.Bundle
@@ -12,13 +11,13 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.widget.doAfterTextChanged
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import vn.udn.ute.appck.apphealthmate.R
-import vn.udn.ute.appck.apphealthmate.databinding.ActivityAdminDepartmentsBinding
-import vn.udn.ute.appck.apphealthmate.databinding.ItemAdminCardBinding
-import vn.udn.ute.appck.apphealthmate.model.ChuyenKhoa
-import vn.udn.ute.appck.apphealthmate.repository.AdminRepository
-import vn.udn.ute.appck.apphealthmate.repository.PatientRepository
-import vn.udn.ute.appck.apphealthmate.util.VietnameseTelex
+import vn.udn.ute.quanlyphongkham.R
+import vn.udn.ute.quanlyphongkham.databinding.ActivityAdminDepartmentsBinding
+import vn.udn.ute.quanlyphongkham.databinding.ItemAdminCardBinding
+import vn.udn.ute.quanlyphongkham.model.ChuyenKhoa
+import vn.udn.ute.quanlyphongkham.repository.AdminRepository
+import vn.udn.ute.quanlyphongkham.repository.PatientRepository
+import vn.udn.ute.quanlyphongkham.util.VietnameseTelex
 
 /**
  * Màn hình Quản lý Chuyên khoa (dbo.ChuyenKhoa):

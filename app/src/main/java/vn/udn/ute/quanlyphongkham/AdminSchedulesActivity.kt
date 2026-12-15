@@ -1,6 +1,5 @@
 package vn.udn.ute.quanlyphongkham.ui.admin
 
-
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.os.Bundle
@@ -10,12 +9,12 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
-import vn.udn.ute.appck.apphealthmate.R
-import vn.udn.ute.appck.apphealthmate.databinding.ActivityAdminSchedulesBinding
-import vn.udn.ute.appck.apphealthmate.databinding.BottomSheetAssignRoomBinding
-import vn.udn.ute.appck.apphealthmate.databinding.ItemAdminCardBinding
-import vn.udn.ute.appck.apphealthmate.model.LichTruc
-import vn.udn.ute.appck.apphealthmate.repository.AdminRepository
+import vn.udn.ute.quanlyphongkham.R
+import vn.udn.ute.quanlyphongkham.databinding.ActivityAdminSchedulesBinding
+import vn.udn.ute.quanlyphongkham.databinding.BottomSheetAssignRoomBinding
+import vn.udn.ute.quanlyphongkham.databinding.ItemAdminCardBinding
+import vn.udn.ute.quanlyphongkham.model.LichTruc
+import vn.udn.ute.quanlyphongkham.repository.AdminRepository
 
 /**
  * Màn hình Duyệt lịch trực Bác sĩ & Gán phòng khám trống (dbo.LichTruc):
