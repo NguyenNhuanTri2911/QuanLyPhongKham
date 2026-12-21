@@ -119,17 +119,41 @@
             android:textColor="@color/text_secondary"
             android:textSize="13sp" />
 
-        <!-- Action Button (Optional) -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnApptAction"
-            style="@style/HealthMate.Button.Tonal"
+        <!-- Action Buttons (Primary & Optional Secondary) -->
+        <LinearLayout
+            android:id="@+id/layoutApptActions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:minHeight="44dp"
-            android:paddingVertical="10dp"
-            android:text="Thao tác"
-            android:visibility="gone" />
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApptAction"
+                style="@style/HealthMate.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="44dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="10dp"
+                android:text="Thao tác"
+                android:textSize="12.5sp"
+                android:visibility="gone" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnApptSecondaryAction"
+                style="@style/HealthMate.Button.Tonal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:minHeight="44dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="10dp"
+                android:text="Thao tác phụ"
+                android:textSize="12.5sp"
+                android:visibility="gone" />
+        </LinearLayout>
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>
 

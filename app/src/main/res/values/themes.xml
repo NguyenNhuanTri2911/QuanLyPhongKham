@@ -88,5 +88,4 @@
         <item name="strokeColor">@color/border_gray</item>
         <item name="strokeWidth">1dp</item>
     </style>
-    <style name="Theme.QuanLyPhongKham" parent="Theme.AppHealthMate" />
 </resources>
