@@ -1,4 +1,4 @@
-﻿package vn.udn.ute.quanlyphongkham.util
+package vn.udn.ute.quanlyphongkham.util
 
 import android.text.Editable
 import android.text.TextWatcher

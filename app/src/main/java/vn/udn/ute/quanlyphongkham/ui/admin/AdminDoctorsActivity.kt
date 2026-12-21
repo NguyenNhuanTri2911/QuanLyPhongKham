@@ -107,7 +107,7 @@ class AdminDoctorsActivity : AppCompatActivity() {
                 val dept = VietnameseTelex.removeAccents(doc.tenKhoa)
                 val bio = VietnameseTelex.removeAccents(doc.chiTietChuyenMon)
                 name.contains(normQ) || dept.contains(normQ) || bio.contains(normQ) ||
-                        doc.soDienThoai.contains(q) || doc.hocVi.contains(q, ignoreCase = true)
+                    doc.soDienThoai.contains(q) || doc.hocVi.contains(q, ignoreCase = true)
             }
         }
 

@@ -56,7 +56,7 @@ class AdminDepartmentsActivity : AppCompatActivity() {
         } else {
             allDepts.filter { d ->
                 VietnameseTelex.removeAccents(d.tenKhoa).contains(normQ) ||
-                        VietnameseTelex.removeAccents(d.moTa.orEmpty()).contains(normQ)
+                    VietnameseTelex.removeAccents(d.moTa.orEmpty()).contains(normQ)
             }
         }
 

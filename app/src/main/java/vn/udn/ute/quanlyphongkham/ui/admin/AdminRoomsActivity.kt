@@ -55,8 +55,8 @@ class AdminRoomsActivity : AppCompatActivity() {
         } else {
             allRooms.filter { r ->
                 VietnameseTelex.removeAccents(r.tenPhong).contains(normQ) ||
-                        VietnameseTelex.removeAccents(r.tenKhoa).contains(normQ) ||
-                        VietnameseTelex.removeAccents(r.viTri.orEmpty()).contains(normQ)
+                    VietnameseTelex.removeAccents(r.tenKhoa).contains(normQ) ||
+                    VietnameseTelex.removeAccents(r.viTri.orEmpty()).contains(normQ)
             }
         }
 

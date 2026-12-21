@@ -2,6 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Quyền kết nối mạng tới Microsoft SQL Server qua JDBC & Thông báo nhắc thuốc -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -10,17 +14,65 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.QuanLyPhongKham">
+        android:theme="@style/Theme.AppHealthMate"
+        android:usesCleartextTraffic="true">
+
+        <!-- Màn hình Khởi động Splash Screen & Auto-Login (Main Launcher) -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:theme="@style/Theme.AppHealthMate.Launcher">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Màn hình Đăng nhập -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Phân hệ Bệnh nhân & Trợ lý Y tế AI -->
+        <activity android:name=".ui.patient.PatientHomeActivity" android:exported="true" />
+        <activity android:name=".ui.patient.AiSymptomActivity" android:exported="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.patient.SelectDepartmentActivity" android:exported="true" />
+        <activity android:name=".ui.patient.DoctorListActivity" android:exported="true" />
+        <activity android:name=".ui.patient.BookingByDateActivity" android:exported="true" />
+        <activity android:name=".ui.patient.BookingActivity" android:exported="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.patient.AppointmentsActivity" android:exported="true" />
+        <activity android:name=".ui.patient.MedicationsActivity" android:exported="true" />
+        <activity android:name=".ui.patient.PrescriptionDetailActivity" android:exported="true" />
+        <activity android:name=".ui.patient.PatientProfileActivity" android:exported="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.patient.NotificationActivity" android:exported="true" />
+
+        <!-- Phân hệ Bác sĩ -->
+        <activity android:name=".ui.doctor.DoctorHomeActivity" android:exported="true" />
+        <activity android:name=".ui.doctor.DoctorScheduleActivity" android:exported="true" />
+        <activity android:name=".ui.doctor.DoctorPatientListActivity" android:exported="true" />
+        <activity android:name=".ui.doctor.DoctorExamineActivity" android:exported="true" />
+        <activity android:name=".ui.doctor.DoctorPrescriptionActivity" android:exported="true" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.doctor.DoctorProfileActivity" android:exported="true" />
+
+        <!-- Phân hệ Quản trị viên (Admin) -->
+        <activity android:name=".ui.admin.AdminDashboardActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminDoctorsActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminPatientsActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminDepartmentsActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminRoomsActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminSchedulesActivity" android:exported="true" />
+        <activity android:name=".ui.admin.AdminAppointmentsActivity" android:exported="true" />
+
+        <receiver
+            android:name=".util.MedicationReminderReceiver"
+            android:exported="false" />
+
     </application>
 
 </manifest>

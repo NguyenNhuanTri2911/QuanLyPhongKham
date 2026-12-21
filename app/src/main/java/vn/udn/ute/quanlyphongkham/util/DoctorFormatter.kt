@@ -1,4 +1,4 @@
-﻿package vn.udn.ute.quanlyphongkham.util
+package vn.udn.ute.quanlyphongkham.util
 
 /**
  * Chuẩn hóa hiển thị tên Bác sĩ kèm học vị, loại bỏ lặp chức danh (VD: "ThS.BS BS. Nam" -> "ThS.BS Nam").

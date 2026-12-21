@@ -1,4 +1,4 @@
-﻿package vn.udn.ute.quanlyphongkham.ui.doctor
+package vn.udn.ute.quanlyphongkham.ui.doctor
 
 import android.app.DatePickerDialog
 import android.content.res.ColorStateList

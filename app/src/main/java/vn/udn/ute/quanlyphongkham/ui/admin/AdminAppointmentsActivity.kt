@@ -89,7 +89,7 @@ class AdminAppointmentsActivity : AppCompatActivity() {
                 val khoa = VietnameseTelex.removeAccents(ap.tenKhoa)
                 val sym = VietnameseTelex.removeAccents(ap.trieuChung)
                 bn.contains(normQ) || bs.contains(normQ) || khoa.contains(normQ) ||
-                        sym.contains(normQ) || ap.soDienThoaiBn.contains(q) || ap.maLichHen.toString() == q
+                    sym.contains(normQ) || ap.soDienThoaiBn.contains(q) || ap.maLichHen.toString() == q
             }
         }
 

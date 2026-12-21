@@ -1,4 +1,4 @@
-﻿package vn.udn.ute.quanlyphongkham.repository
+package vn.udn.ute.quanlyphongkham.repository
 
 import vn.udn.ute.quanlyphongkham.database.SqlServerManager
 import vn.udn.ute.quanlyphongkham.model.*

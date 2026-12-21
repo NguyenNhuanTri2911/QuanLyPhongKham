@@ -1,4 +1,4 @@
-﻿package vn.udn.ute.quanlyphongkham.ui.patient
+package vn.udn.ute.quanlyphongkham.ui.patient
 
 import android.content.Intent
 import android.content.res.ColorStateList

@@ -84,9 +84,9 @@ class AdminPatientsActivity : AppCompatActivity() {
         } else {
             byStatus.filter { p ->
                 VietnameseTelex.removeAccents(p.hoTen).contains(normQ) ||
-                        p.soDienThoai.contains(q) ||
-                        VietnameseTelex.removeAccents(p.email.orEmpty()).contains(normQ) ||
-                        VietnameseTelex.removeAccents(p.diaChi.orEmpty()).contains(normQ)
+                    p.soDienThoai.contains(q) ||
+                    VietnameseTelex.removeAccents(p.email.orEmpty()).contains(normQ) ||
+                    VietnameseTelex.removeAccents(p.diaChi.orEmpty()).contains(normQ)
             }
         }
 
@@ -122,7 +122,7 @@ class AdminPatientsActivity : AppCompatActivity() {
             )
             itemCard.tvItemDetails.text =
                 "Email: ${p.email ?: "Chưa cập nhật"} • Giới tính: ${p.gioiTinh} • Nhóm máu: ${p.nhomMau ?: "O+"}\n" +
-                        "Địa chỉ: ${p.diaChi ?: "Chưa cập nhật"}"
+                    "Địa chỉ: ${p.diaChi ?: "Chưa cập nhật"}"
             itemCard.layoutActions.visibility = View.VISIBLE
 
             itemCard.btnPrimary.text = "📋 Xem bệnh sử"
@@ -181,8 +181,8 @@ class AdminPatientsActivity : AppCompatActivity() {
         sheetBinding.tvPatSumWeight.text = "${p.canNang ?: "65"} kg"
         sheetBinding.tvPatSumAlerts.text =
             "⚠️ Dị ứng: ${extra.allergies}\n" +
-                    "🩺 Bệnh nền: ${extra.chronicConditions}\n" +
-                    "📞 SOS: ${extra.emergencyContactName} (${extra.emergencyContactPhone})"
+                "🩺 Bệnh nền: ${extra.chronicConditions}\n" +
+                "📞 SOS: ${extra.emergencyContactName} (${extra.emergencyContactPhone})"
 
         sheetBinding.tvPatSumApptsHeader.text = "Lịch sử Lịch hẹn (${appts.size})"
         sheetBinding.layoutPatSumAppts.removeAllViews()

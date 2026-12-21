@@ -248,10 +248,10 @@ object AdminRepository {
     fun findConflictingSchedule(maPhong: Int, ngayTruc: String, caTruc: String, excludeScheduleId: Int): LichTruc? {
         return getAllSchedules().firstOrNull {
             it.maLichTruc != excludeScheduleId &&
-                    it.trangThai &&
-                    it.maPhong == maPhong &&
-                    it.ngayTruc == ngayTruc &&
-                    it.caTruc.equals(caTruc, ignoreCase = true)
+                it.trangThai &&
+                it.maPhong == maPhong &&
+                it.ngayTruc == ngayTruc &&
+                it.caTruc.equals(caTruc, ignoreCase = true)
         }
     }
 
