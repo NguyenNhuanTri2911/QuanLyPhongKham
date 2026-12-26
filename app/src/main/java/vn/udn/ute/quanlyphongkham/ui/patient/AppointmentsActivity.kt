@@ -12,6 +12,7 @@ import android.widget.Spinner
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.widget.doAfterTextChanged
 import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
@@ -50,6 +51,11 @@ class AppointmentsActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         binding.btnBack.setOnClickListener { finish() }
+
+        VietnameseTelex.attach(binding.etSearchAppointment)
+        binding.etSearchAppointment.doAfterTextChanged {
+            selectTab(currentTab)
+        }
 
         binding.btnTabUpcoming.setOnClickListener { selectTab("UPCOMING") }
         binding.btnTabCompleted.setOnClickListener { selectTab("COMPLETED") }
@@ -91,7 +97,9 @@ class AppointmentsActivity : AppCompatActivity() {
             else -> all
         }
 
-        renderAppointments(filtered)
+        val keyword = binding.etSearchAppointment.text?.toString().orEmpty()
+        val searched = PatientRepository.searchAppointmentsByPatientOrDoctor(filtered, keyword)
+        renderAppointments(searched)
     }
 
     private fun renderAppointments(list: List<LichHen>) {

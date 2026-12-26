@@ -147,7 +147,26 @@
             </LinearLayout>
         </HorizontalScrollView>
     </com.google.android.material.card.MaterialCardView>
+    <!-- Ô tìm kiếm lịch hẹn theo tên bệnh nhân hoặc bác sĩ -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilSearchAppointment"
+        style="@style/HealthMate.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        android:hint="Tìm theo tên bệnh nhân hoặc bác sĩ...">
 
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSearchAppointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+    </com.google.android.material.textfield.TextInputLayout>
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"

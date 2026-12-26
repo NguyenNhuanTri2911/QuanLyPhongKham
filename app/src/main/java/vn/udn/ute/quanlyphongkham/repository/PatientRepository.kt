@@ -608,6 +608,30 @@ object PatientRepository {
     }
 
     /**
+     * Tìm lịch hẹn theo tên bệnh nhân (hoặc người khám hộ) hay tên bác sĩ (hỗ trợ không dấu).
+     */
+    fun searchAppointmentsByPatientOrDoctor(
+        appointments: List<LichHen>,
+        keyword: String
+    ): List<LichHen> {
+        val trimmed = keyword.trim()
+        if (trimmed.isEmpty()) return appointments
+
+        val normQuery = vn.udn.ute.quanlyphongkham.util.VietnameseTelex.removeAccents(trimmed)
+        return appointments.filter { appt ->
+            val patientName = appt.tenNguoiKham?.takeIf { it.isNotBlank() } ?: appt.tenBenhNhan
+            val normPatient = vn.udn.ute.quanlyphongkham.util.VietnameseTelex.removeAccents(patientName)
+            val normDoctor = vn.udn.ute.quanlyphongkham.util.VietnameseTelex.removeAccents(appt.tenBacSi)
+            val fullDoctor = vn.udn.ute.quanlyphongkham.util.VietnameseTelex.removeAccents(
+                vn.udn.ute.quanlyphongkham.util.DoctorFormatter.formatName(appt.hocViBacSi, appt.tenBacSi)
+            )
+            normPatient.contains(normQuery) ||
+                normDoctor.contains(normQuery) ||
+                fullDoctor.contains(normQuery)
+        }
+    }
+
+    /**
      * Lấy danh sách đơn thuốc và chi tiết thuốc của bệnh nhân từ dbo.DonThuoc & dbo.ChiTietDonThuoc.
      */
     fun getPrescriptionsByPatient(patientPhone: String): List<DonThuoc> {
