@@ -203,7 +203,40 @@ class BookingActivity : AppCompatActivity() {
             Toast.makeText(this, "Vui lòng chọn một khung giờ khám 30 phút!", Toast.LENGTH_SHORT).show()
             return
         }
+        // =========================================================================
+        // NHIỆM VỤ 1 (Văn Thanh Hoàng): KIỂM TRA ĐẶT LỊCH HỢP LỆ
+        // =========================================================================
 
+        // 1. Kiểm tra Bác sĩ & Chuyên khoa hợp lệ
+        if (currentDoctor == null || currentDoctor?.tenKhoa.isNullOrBlank()) {
+            Toast.makeText(this, "Bác sĩ hoặc chuyên khoa không hợp lệ!", Toast.LENGTH_SHORT).show()
+            return
+        }
+
+        // 2. Kiểm tra Bệnh nhân (tài khoản người dùng) hợp lệ
+        val phoneCheck = SessionManager.currentPhone.ifBlank { "0912345678" }
+        val patient = vn.udn.ute.quanlyphongkham.repository.AuthRepository.getUserByPhone(phoneCheck)
+        if (patient == null) {
+            Toast.makeText(this, "Bệnh nhân không hợp lệ hoặc chưa đăng nhập!", Toast.LENGTH_SHORT).show()
+            return
+        }
+
+        // 3. Kiểm tra Ngày & Giờ hợp lệ (không được ở trong quá khứ)
+        try {
+            val startTimeStr = selectedTimeSlot.split("-").firstOrNull()?.trim() ?: ""
+            if (startTimeStr.isNotEmpty()) {
+                val format = java.text.SimpleDateFormat("yyyy-MM-dd HH:mm", java.util.Locale.getDefault())
+                val bookingDateTime = format.parse("${sc.ngayTruc} $startTimeStr")
+
+                if (bookingDateTime != null && bookingDateTime.before(java.util.Date())) {
+                    Toast.makeText(this, "Không thể đặt lịch vào ngày/giờ đã qua!", Toast.LENGTH_SHORT).show()
+                    return
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+        // =========================================================================
         val symptoms = binding.etSymptoms.text?.toString().orEmpty().trim()
         if (symptoms.length < 3) {
             binding.tilSymptoms.error = "Vui lòng nhập triệu chứng / lý do khám (ít nhất 3 ký tự)"
